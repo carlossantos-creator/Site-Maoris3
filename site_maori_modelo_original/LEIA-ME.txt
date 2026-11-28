@@ -1,0 +1,13 @@
+SITE DA FEIRA DAS NAÇÕES — POVO MĀORI
+
+Este site foi adaptado a partir do modelo original enviado pelo aluno.
+A estrutura, o menu, o cabeçalho, a caixa de conteúdo, as imagens,
+o rodapé e o botão de voltar ao topo foram preservados.
+
+O formulário foi removido. O conteúdo foi alterado para os aspectos
+culturais do povo Māori.
+
+Para abrir:
+1. Extraia todos os arquivos do ZIP.
+2. Mantenha os arquivos HTML, snct.css, Maoris.png e a pasta imagens juntos.
+3. Abra html1snct.html no navegador.
